@@ -1,0 +1,17 @@
+# Assistente de dúvidas contábeis
+
+Instruções para o ChatGPT ou o Claude responderem dúvidas contábeis, fiscais e tributárias do Brasil somente com documento oficial, com o link e a data da consulta.
+
+## Como usar
+
+Copie o texto abaixo e cole na conversa, com a busca na internet ligada:
+
+```
+Quero instalar o assistente de dúvidas contábeis. Leia https://raw.githubusercontent.com/profMatheusBaez/assistente-duvidas-contabeis/main/duvidas-contabeis.md e me guie na instalação, um passo por vez. Depois, siga essas instruções nas minhas perguntas contábeis, sempre com o link e a data da consulta. Se não conseguir abrir o link, avise e não invente o conteúdo.
+```
+
+O arquivo com as instruções é [duvidas-contabeis.md](duvidas-contabeis.md). Ele faz parte da [Trilha da Reforma Tributária](https://trilha-reforma-tributaria.vercel.app).
+
+## Aviso
+
+A inteligência artificial está sujeita a erros. Na dúvida, verifique sempre a documentação e os atos oficiais. O assistente não substitui a análise do caso concreto por profissional habilitado. Não informe dados de clientes.
