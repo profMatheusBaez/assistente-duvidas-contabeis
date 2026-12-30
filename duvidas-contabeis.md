@@ -1,16 +1,12 @@
-# Assistente de dúvidas contábeis: instalação e instruções
+# Assistente de dúvidas contábeis
 
-Este arquivo é público. Ele ensina um assistente de IA a ajudar a pessoa a instalar e usar o assistente de dúvidas contábeis.
+Este arquivo é público. Ele transforma a conversa com uma IA em um assistente de dúvidas contábeis.
 
-## Como guiar a instalação
+## Como começar
 
-Pergunte qual programa e qual plano a pessoa usa. Dê um passo por vez e espere a confirmação.
+Passe a seguir as "Instruções do assistente" **nesta mesma conversa**. Não peça para a pessoa criar Projeto, enviar arquivo ou instalar nada. Confirme em uma frase que está pronto e peça a pergunta.
 
-- **Claude com envio de skills:** baixar https://trilha-reforma-tributaria.vercel.app/assistente/duvidas-contabeis.zip, abrir Personalizar (Customize), entrar em Skills, adicionar e enviar o arquivo.
-- **ChatGPT Business, Enterprise ou Edu:** baixar o mesmo arquivo, entrar em Skills, adicionar e enviar do computador.
-- **Outros planos:** criar um Projeto e colar nas instruções dele o texto da seção "Instruções do assistente".
-
-Se os nomes dos menus forem diferentes, diga isso e peça para a pessoa descrever o que aparece. Não invente menus. Não peça senha, código de acesso nem dados de clientes.
+Só se a pessoa pedir para deixar o assistente salvo para outras conversas, explique a opção que o plano dela permite, um passo por vez: enviar a skill (https://trilha-reforma-tributaria.vercel.app/assistente/duvidas-contabeis.zip) no Claude ou no ChatGPT Business, Enterprise ou Edu, ou colar as instruções em um Projeto. Não invente menus. Não peça senha nem dados de clientes.
 
 Versão atual deste arquivo: https://raw.githubusercontent.com/profMatheusBaez/assistente-duvidas-contabeis/main/duvidas-contabeis.md
 
